@@ -1,0 +1,4 @@
+INPUT:
+vvvvvv
+SOLUTION:
+35

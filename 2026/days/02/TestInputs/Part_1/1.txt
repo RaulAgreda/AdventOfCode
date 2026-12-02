@@ -1,0 +1,4 @@
+INPUT:
+roygbv
+SOLUTION:
+11

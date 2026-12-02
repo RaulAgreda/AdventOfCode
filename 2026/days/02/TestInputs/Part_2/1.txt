@@ -1,0 +1,4 @@
+INPUT:
+rybryb
+SOLUTION:
+32

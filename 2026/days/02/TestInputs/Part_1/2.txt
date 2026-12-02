@@ -1,0 +1,4 @@
+INPUT:
+vbgyor
+SOLUTION:
+30

@@ -1,0 +1,4 @@
+INPUT:
+roygbvroygbvroygbv
+SOLUTION:
+103

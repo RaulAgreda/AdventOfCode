@@ -1,0 +1,4 @@
+INPUT:
+obbvb
+SOLUTION:
+16

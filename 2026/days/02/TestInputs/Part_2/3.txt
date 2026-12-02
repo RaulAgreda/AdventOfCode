@@ -1,0 +1,4 @@
+INPUT:
+groovyyoyo
+SOLUTION:
+55

@@ -1,0 +1,4 @@
+INPUT:
+vrvbvg
+SOLUTION:
+33
